@@ -1,3 +1,4 @@
+/* Youth Heart Team global & animation styles */
 @import "tailwindcss";
 @custom-variant dark (&:where(.dark, .dark *));
 
@@ -27,4 +28,47 @@ html {
 ::selection {
   background: #46629e;
   color: #ffffff;
+}
+
+.font-khmer {
+  font-family: "Kantumruy Pro", "Hanuman", "Plus Jakarta Sans", sans-serif;
+  line-height: 1.85;
+}
+
+.font-khmer-title {
+  font-family: "Koulen", "Kantumruy Pro", "Hanuman", sans-serif;
+  letter-spacing: 0.02em;
+}
+
+@keyframes marqueeScroll {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marqueeScroll 42s linear infinite;
+}
+
+.animate-marquee.paused {
+  animation-play-state: paused;
+}
+
+@keyframes floatSlow {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.animate-float-slow {
+  animation: floatSlow 5s ease-in-out infinite;
 }
